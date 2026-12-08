@@ -11,7 +11,7 @@
 - 💻 Programo principalmente em **Java** e estou estudando **Spring Boot** e **MySQL**
 - 🌱 Também estudo **Python** e tenho interesse em **IA** e **dados**
 - 🔎 Procurando meu primeiro **estágio em desenvolvimento back-end**
-- 🇺🇸 Estudando inglês
+- 📚 Estudando inglês
 
 ## Tecnologias
 
