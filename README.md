@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Pedro 👋</h1>
+<h1 align="center">Olá, eu sou o Pedro </h1>
 <p align="center">Estudante de Análise e Desenvolvimento de Sistemas · Porto Alegre, RS</p>
 
 <p align="center">
@@ -7,11 +7,11 @@
 
 ## Sobre mim
 
-- 🎓 Estou no 4º semestre de **Análise e Desenvolvimento de Sistemas** na Unisinos
-- 💻 Programo principalmente em **Java** e estou estudando **Spring Boot** e **MySQL**
-- 🌱 Também estudo **Python** e tenho interesse em **IA** e **dados**
-- 🔎 Procurando meu primeiro **estágio em desenvolvimento back-end**
-- 📚 Estudando inglês
+-  Estou no 4º semestre de **Análise e Desenvolvimento de Sistemas** na Unisinos
+-  Programo principalmente em **Java** e estou estudando **Spring Boot** e **MySQL**
+-  Também estudo **Python** e tenho interesse em **IA** e **automações**
+-  Procurando meu primeiro **estágio em desenvolvimento back-end**
+-  Estudando inglês para adquirir fluência
 
 ## Tecnologias
 
@@ -28,4 +28,4 @@
 
 ## Contato
 
-Me chama no [LinkedIn](https://www.linkedin.com/in/pedronotari26/) 🙂
+Me chama no [LinkedIn](https://www.linkedin.com/in/pedronotari26/) 
