@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Pedro 👋</h1>
+<p align="center">Estudante de Análise e Desenvolvimento de Sistemas · Porto Alegre, RS</p>
 
-<!--
-**PedroNotari/PedroNotari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedronotari26/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Estou no 4º semestre de **Análise e Desenvolvimento de Sistemas** na Unisinos
+- 💻 Programo principalmente em **Java** e estou estudando **Spring Boot** e **MySQL**
+- 🌱 Também estudo **Python** e tenho interesse em **IA** e **dados**
+- 🔎 Procurando meu primeiro **estágio em desenvolvimento back-end**
+- 🇺🇸 Estudando inglês
+
+## Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,python,js,html,css,git,github,eclipse,vscode" alt="Tecnologias">
+</p>
+
+## Projetos
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Assistência Técnica](https://github.com/PedroNotari/assistencia-tecnica) | Sistema para gerenciar clientes, técnicos e ordens de serviço | Java, POO |
+| [Cuida+](https://github.com/PedroNotari/CuidaMais) | Módulo de agendamento de consultas do site de uma clínica (trabalho em grupo – Unisinos) | HTML, CSS, JavaScript |
+
+## Contato
+
+Me chama no [LinkedIn](https://www.linkedin.com/in/pedronotari26/) 🙂
